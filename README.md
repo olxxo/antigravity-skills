@@ -6,7 +6,7 @@
 
 | Skill | 路径 | 简介 |
 | :--- | :--- | :--- |
-| `textbook-review-pdf` | [`skills/textbook-review-pdf/`](./skills/textbook-review-pdf/) | 从教材 PDF（支持文本型与扫描版）生成学术出版级 LaTeX 风格复习讲义 PDF，内置 KaTeX 数学排版、三线表、多色知识卡片、习题精选解析与视觉核验闭环。 |
+| `textbook-review-pdf` | [`skills/textbook-review-pdf/`](./skills/textbook-review-pdf/) | 从教材 PDF（支持文本型与扫描版）生成学术出版级 LaTeX 风格复习讲义 PDF，内置 KaTeX 数学排版、三线表、多色知识卡片、习题精选解析与视觉核验闭环。效果参考：[`Ch5RealQuadraticFormsReview.pdf`](./skills/textbook-review-pdf/examples/Ch5RealQuadraticFormsReview.pdf) |
 
 ## 安装方式
 

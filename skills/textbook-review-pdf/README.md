@@ -8,12 +8,18 @@
 textbook-review-pdf/
 ├── SKILL.md                  # 技能主说明与 6 步工作流规范
 ├── README.md                 # 安装与使用说明（本文件）
+├── examples/
+│   └── Ch5RealQuadraticFormsReview.pdf  # 排版与内容效果参考样例
 ├── resources/
 │   └── template.html         # A4 学术讲义 HTML/CSS/KaTeX 样板
 └── scripts/
     ├── slice_pdf.py          # 教材 PDF 检测与按书页偏移量切片工具
     └── render_pdf.ps1        # Chrome / Edge 无头渲染脚本（Windows）
 ```
+
+## 效果参考
+
+- 样例 PDF：[`examples/Ch5RealQuadraticFormsReview.pdf`](./examples/Ch5RealQuadraticFormsReview.pdf)（《线性代数讲义》第 5 章实二次型复习讲义参考样例，展示页眉页脚、知识脉络总览、目录、定义/定理/易错警示/点评卡片、三线表及习题解析的最终呈现效果）。
 
 ## 环境依赖
 
