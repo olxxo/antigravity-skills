@@ -1,6 +1,6 @@
 # Antigravity Skills
 
-个人 Antigravity Agent 技能合集仓库，按 Antigravity 标准 `skills/<skill-name>/` 结构组织，便于跨设备同步或分享给他人使用。
+Antigravity Agent 技能合集仓库，按 Antigravity 标准 `skills/<skill-name>/` 结构组织，便于跨设备同步或分享给他人使用。
 
 ## 技能列表
 
